@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "Комбинезон",
+    "vendor_code": "001",
+    "description": "Теплая вещь для зимних прогулок.",
+    "material": "курточная ткань, синтепон",
+    "price": 3000,
+    "img": "./images/dog_1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Дождевик",
+    "vendor_code": "002",
+    "description": "Плащевая ткань защищает от дождя и грязи.",
+    "material": "плащевка",
+    "price": 1800,
+    "img": "./images/dog_2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Свитер",
+    "vendor_code": "003",
+    "description": "Мягкий свитер для прохладной погоды.",
+    "material": "шерсть, акрил, плюш",
+    "price": 1500,
+    "img": "./images/dog_3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Жилет",
+    "vendor_code": "004",
+    "description": "Легкое утепление для осени и весны.",
+    "material": "курточная ткань, синтепон",
+    "price": 1200,
+    "img": "./images/dog_4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Футболка",
+    "vendor_code": "005",
+    "description": "Хлопковая футболка для лета.",
+    "material": "хлопок",
+    "price": 700,
+    "img": "./images/dog_5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Бандана",
+    "vendor_code": "006",
+    "description": "Легкий летний аксессуар.",
+    "material": "хлопок",
+    "price": 300,
+    "img": "./images/dog_6.jpg"
+  }
+]

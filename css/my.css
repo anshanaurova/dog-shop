@@ -1,0 +1,43 @@
+.card-subtitle {
+  margin-top: 1.5rem;
+}
+
+.people {
+  align-self: center;
+  height: 300px;
+  width: fit-content;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.site-header {
+  background: url("bg.jpg") center / cover no-repeat;
+}
+
+.content-pink {
+  background-color: #fdf1f3;
+  color: #333;
+}
+
+.content-pink a {
+  color: #0044cc;
+}
+.content-pink a:hover {
+  color: #002288;
+}
+
+.shop-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.shop-item {
+  width: 100%;
+  max-width: 240px;
+}
+
+.shop-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}

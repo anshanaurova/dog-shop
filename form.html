@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Форма заказа</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./css/my.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="card card-header site-header">
+            <div class="card-body">
+                <h1 class="card-title text-center mb-0">Одежда для собак на заказ</h1>
+            </div>
+        </header>
+
+        <div class="card">
+
+            <nav class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./form.html">Форма заказа</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./shop.html">Каталог</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./program.html">Я и моя образовательная программа</a></li>
+                </ul>
+            </nav>
+
+            <main class="card-body">
+                <h5 class="text-center mb-4" id="top_of_page">Заказ одежды для собаки</h5>
+
+                <form action="https://www.bing.com/search" method="get" target="_blank">
+                    <input type="hidden" name="q" value="заказ одежды для собак">
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="client_name" class="form-label">Ваше имя</label>
+                            <input type="text" class="form-control" id="client_name" name="client_name" value="Гость" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="dog_name" class="form-label">Кличка собаки</label>
+                            <input type="text" class="form-control" id="dog_name" name="dog_name" value="Пес" required>
+                        </div>
+
+                        <div class="col-12">
+                            <span class="form-label d-block">Изделие</span>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item1" value="Комбинезон" checked><label class="form-check-label" for="item1">Комбинезон</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item2" value="Дождевик"><label class="form-check-label" for="item2">Дождевик</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item3" value="Свитер"><label class="form-check-label" for="item3">Свитер</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item4" value="Жилет"><label class="form-check-label" for="item4">Жилет</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item5" value="Футболка"><label class="form-check-label" for="item5">Футболка</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="item" id="item6" value="Бандана"><label class="form-check-label" for="item6">Бандана</label></div>
+                        </div>
+
+                        <div class="col-6 col-md-3">
+                            <label for="quantity" class="form-label">Количество</label>
+                            <input type="number" class="form-control" id="quantity" name="quantity" value="1" min="1" required>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <label for="back_length" class="form-label">Длина спины, см</label>
+                            <input type="number" class="form-control" id="back_length" name="back_length" value="30" min="1" required>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <label for="chest_girth" class="form-label">Обхват груди, см</label>
+                            <input type="number" class="form-control" id="chest_girth" name="chest_girth" value="45" min="1" required>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <label for="neck_girth" class="form-label">Обхват шеи, см</label>
+                            <input type="number" class="form-control" id="neck_girth" name="neck_girth" value="30" min="1" required>
+                        </div>
+
+                        <div class="col-12">
+                            <span class="form-label d-block">Дополнительно</span>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" name="extras" id="extra1" value="Светоотражающие элементы" checked><label class="form-check-label" for="extra1">Светоотражающие элементы</label></div>
+                            <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" name="extras" id="extra2" value="Вышивка клички"><label class="form-check-label" for="extra2">Вышивка клички</label></div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="passport" class="form-label">Серия и номер паспорта получателя</label>
+                            <input type="text" class="form-control" id="passport" name="passport" value="0000 000000" pattern="[0-9 ]{10,11}" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="birth_date" class="form-label">Дата рождения получателя</label>
+                            <input type="date" class="form-control" id="birth_date" name="birth_date" value="2001-01-01" required>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <button type="reset" class="btn btn-secondary">Обновить</button>
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </div>
+                </form>
+            </main>
+            <footer class="card card-footer text-center py-3">
+                <div class="card-body p-0">
+                    <p class="mb-0">Контрольная работа 2 · Магазин одежды для собак на заказ</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script crossorigin="anonymous"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
